@@ -1,0 +1,11 @@
+# Logs
+logs
+*.log
+/session
+/testing
+node_modules/
+cache
+database/
+package-lock.json
+lib/cookies.json
+lib/spam

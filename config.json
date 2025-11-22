@@ -1,0 +1,92 @@
+{
+  "botSettings": {
+    "botName": "Laylaa-MD",
+    "version": "1.0.0",
+    "author": "vitaa_imup",
+    "prefix": ".",
+    "timezone": "Asia/Jakarta",
+    "language": "id",
+    "autoRead": false,
+    "autoTyping": true,
+    "autoRecording": false,
+    "selfReply": false,
+    "publicMode": true
+  },
+  "ownerSettings": {
+    "owners": [
+      "6289658675858@s.whatsapp.net"
+    ],
+    "ownerName": "vitaa_imup",
+    "ownerNumber": "6289658675858"
+  },
+  "adminSettings": {
+    "admins": [],
+    "autoPromoteOwner": true
+  },
+  "limitSettings": {
+    "dailyLimit": 50,
+    "premiumLimit": 999,
+    "limitResetHour": 0,
+    "limitResetMinute": 0
+  },
+  "cooldownSettings": {
+    "globalCooldown": 1,
+    "userCooldown": 3,
+    "groupCooldown": 5
+  },
+  "databaseSettings": {
+    "saveInterval": 30000,
+    "backupInterval": 3600000,
+    "maxBackups": 5,
+    "autoCleanup": true
+  },
+  "securitySettings": {
+    "antiSpam": true,
+    "maxMessagePerMinute": 10,
+    "blacklistedNumbers": [],
+    "whitelistedNumbers": [],
+    "blockInvalidCommands": false
+  },
+  "featureSettings": {
+    "welcomeMessage": true,
+    "goodbyeMessage": true,
+    "antiLink": false,
+    "autoKickBadWords": false,
+    "levelSystem": true,
+    "economySystem": false
+  },
+  "apiKeys": {
+    "googleApi": "",
+    "weatherApi": "",
+    "translateApi": "",
+    "newsApi": ""
+  },
+  "webhookSettings": {
+    "enabled": false,
+    "url": "",
+    "secret": ""
+  },
+  "logSettings": {
+    "logLevel": "info",
+    "logToFile": true,
+    "logFilePath": "./logs/bot.log",
+    "coloredLogs": true,
+    "logCommands": true,
+    "logErrors": true,
+    "logConnections": true
+  },
+  "replyMessages": {
+    "groupOnly": "❌ This command can only be used in groups.",
+    "privateOnly": "❌ This command can only be used in private chat.",
+    "adminOnly": "❌ This command is only for admins.",
+    "ownerOnly": "❌ This command is only for bot owner.",
+    "premiumOnly": "❌ This command is only for premium users.",
+    "limitReached": "❌ You have reached your daily limit!\n\n📊 Current Status:\n├ 🎫 Remaining: {limit} commands\n├ 💎 Upgrade to Premium for unlimited usage\n├ 🔄 Limit resets daily at 00:00 WIB\n└ 📞 Contact owner for premium access\n\n💡 Use .limit to check your usage.",
+    "botAdmin": "❌ I need admin privileges to execute this command.",
+    "needAdmin": "❌ You need to be a group admin to use this command.",
+    "cooldown": "⏰ Please wait {cooldown} seconds before using this command again.",
+    "error": "❌ An error occurred while executing the command.",
+    "welcome": "👋 Welcome to the group, @{user}!\n\nPlease follow the group rules and enjoy your stay! 🎉",
+    "goodbye": "👋 Goodbye @{user}!\n\nThanks for being part of our group! 🙏"
+  }
+}
